@@ -4,7 +4,7 @@ axisregistry==0.4.16
 beautifulsoup4==4.15.0
 blackrenderer==0.8.2
 booleanOperations==0.10.0
-brotli==1.2.0
+brotli==1.2.1
 bump2version==1.0.1
 bumpfontversion==0.4.1
 cattrs==26.1.0
